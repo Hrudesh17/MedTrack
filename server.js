@@ -5,7 +5,7 @@
 
 const express = require("express");
 const mysql = require("mysql2/promise");
-const bcrypt = require("bcrypt");
+const bcrypt = require("bcryptjs");
 const session = require("express-session");
 const cors = require("cors");
 const path = require("path");
